@@ -91,7 +91,7 @@ body {
 
 footer{color:#ffffff}
 
-img {
+img:not(#header img) {
   max-width: 100%;
   height: auto;
 }
