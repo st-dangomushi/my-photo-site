@@ -16,38 +16,16 @@ a{
     text-decoration: none; 
 }
 
-header ul{margin:0;
+header ul{
 display:flex;
 }
-span{color:#ffaa00;}
 
-#gold{font-size: 30px;
-  color: #dbb00b; 
-  background: linear-gradient(
-    90deg,
-    #8c7537 0%,
-    #dbb00b 45%,
-    #fde79d 70%,
-    #dbb10c 85%,
-    #bc7f04 90%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
 
-#top{
-    height: 400px; 
-    padding:100px;
-    text-align: center; 
-    background-image: url("IMG_4482 2.jpeg");
-    background-size: cover; 
-}
 
 #toptexts{
-    width: 70%; 
+    width:100%; 
     margin: 0 auto;
-    padding: 40px; 
+    padding: 15px; 
     background-color: rgba(255, 255, 255, 0.8); 
     border-radius: 20px;
 }
@@ -67,18 +45,11 @@ span{color:#ffaa00;}
     color: black; 
 }
 
-#main {background:rgb(255, 255, 255,60%); }
 
-#kurame{background:#2a3e71;
-    color:rgb(255, 255, 255)
+
+#main {
+  background: rgb(255 255 255 / 40%); 
 }
-
-body {
-    color:rgb(0, 0, 0);
-    text-align:center;
-     margin: 0 auto; padding: 0;
-    width: 80%; 
-background: linear-gradient(135deg,#86d1ff, #b4e6f8 , #cfefdd , #ffdfd7 , #cfefdd ,#ffab61);}
 img{
   float: left;
 }
@@ -87,6 +58,53 @@ img{
 dt {
  font-size: 20px;
 }
+
+span{color:#ffaa00;}
+
+#gold{font-size: 30px;
+  color: #dbb00b; 
+  background: linear-gradient(
+    90deg,
+    #8c7537 0%,
+    #dbb00b 45%,
+    #fde79d 70%,
+    #dbb10c 85%,
+    #bc7f04 90%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body.month-11 #top{
+    height: 400px; 
+    padding:100px;
+    text-align: center; 
+    background-image: url("IMG_4482 2.jpeg");
+    background-size: cover; 
+    max-width: 1200px;
+}
+body.month-11 {
+    color:rgb(0, 0, 0);
+    text-align:center;
+     margin: 0 auto; padding: 0;
+    width: 80%; 
+background: linear-gradient(135deg,#86d1ff, #b4e6f8 , #cfefdd , #ffdfd7 , #cfefdd ,#ffab61);}
+body.month-12 #top {
+    height: 400px; 
+    padding:100px;
+    text-align: center; 
+    background-image: url("DSC01657.JPG");
+    background-size: cover; 
+    max-width: 1200px;
+}
+body.month-12 {
+    color:rgb(0, 0, 0);
+    text-align:center;
+     margin: 0 auto; padding: 0;
+    width: 80%; 
+background: #86d1ff;}
+
+
 
 
 
