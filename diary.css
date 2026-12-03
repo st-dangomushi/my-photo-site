@@ -112,12 +112,18 @@ body.month-12 #top {
     background-size: cover; 
     max-width: 1200px;
 }
+
 body.month-12 {
     color:rgb(0, 0, 0);
     text-align:center;
      margin: 0 auto; padding: 0;
     width: 80%; 
-background: #86d1ff;}
+background: linear-gradient(#28505c,#99cc99,#c7c7a9,#a1b3a1,#6b8a8d,#6b8a8d,#003333);}
+
+
+p{
+  line-height: 2; 
+}
 
 
 
