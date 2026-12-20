@@ -33,5 +33,10 @@
 }
 
 body{text-align: center; } 
+body {
+  cursor: url("ka-soru.png") 32 32, auto;
+}
+
+
 
 
