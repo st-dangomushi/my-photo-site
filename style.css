@@ -1,3 +1,15 @@
+body {
+  cursor: url("ka-soru.png") 32 32, auto;
+    margin: 0;
+    text-align: center; 
+  
+}
+
+header{background-color:#ffffff;}
+
+a {
+  color: #000000;
+}
 #top {
   background-image: url("topgazou.jpeg");
   background-size: contain;     
@@ -18,24 +30,20 @@
 
           
 }
-.animation{
+.animation {
   display: inline-block; /* 上下に動かすために必須 */
   animation: swayY 1.5s infinite ease-in-out;
 }
 
+/* ↓ これを追加してください（上下に揺れる動きの定義） */
 @keyframes swayY {
   0%, 100% {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-4px); /* 上に4pxだけ移動（数値で揺れ幅を調整） */
+    transform: translateY(-6px); /* 上に6px動く（数字を変えると揺れ幅が変わります） */
   }
 }
-
-body {text-align: center;
-  cursor: url("ka-soru.png") 32 32, auto;
-}
-
 
 
 
